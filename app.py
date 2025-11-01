@@ -66,12 +66,12 @@ def get_db_connection():
     try:
         # Configuración para XAMPP (sin contraseña por defecto)
         db_config = {
-            'host': '127.0.0.1',  # Usar 127.0.0.1 en lugar de localhost
-            'database': 'chat_local',  # Nombre exacto de la base de datos
-            'user': 'root',           # Usuario por defecto de XAMPP
-            'password': '',           # Sin contraseña por defecto en XAMPP
+            'host': 'mysql-flazaro.alwaysdata.net',  # Usar 127.0.0.1 en lugar de localhost
+            'database': 'flazaro_chat_python',  # Nombre exacto de la base de datos
+            'user': 'flazaro',           # Usuario por defecto de XAMPP
+            'password': 'mathias-08',           # Sin contraseña por defecto en XAMPP
             'port': 3306,             # Puerto por defecto de MySQL
-            'auth_plugin': 'mysql_native_password'  # Método de autenticación de XAMPP
+            #'auth_plugin': 'mysql_native_password'  # Método de autenticación de XAMPP
         }
         
         print("Intentando conectar con la configuración:", {k: v if k != 'password' else '***' for k, v in db_config.items()})
